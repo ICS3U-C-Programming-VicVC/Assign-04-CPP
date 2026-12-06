@@ -62,7 +62,7 @@ int main() {
 
         int termsInt = std::stoi(termsStr);
 
-        if (terms != termsInt) {
+        if (angle < 0 || terms < 1 || terms != termsInt) {
             std::cout
             << "Either angle: "
             << angleStr
